@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Demet Karakus
 
-<!--
-**Demetkarakus/Demetkarakus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Computer Science graduate at Anglia Ruskin University, interested in software development, cloud infrastructure, cybersecurity, and technology operations.
 
-Here are some ideas to get you started:
+#Technical Interests
+- Software Development
+- Cloud Infrastructure
+- Linux Systems
+- Cybersecurity
+- Networking
+- Digital Forensics
+- Image Processing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Raspberry Pi Private Cloud System using Nextcloud
+- Enterprise Network Design & Routing Project using Cisco Packet Tracer
+- MATLAB Image Processing & Analysis Project
+
+## Skills
+Java | Python | C++ | SQL | Linux | AWS Cloud Fundamentals | Raspberry Pi | Cisco Packet Tracer | MATLAB | Git/GitHub
+
+## Connect with me
+LinkedIn: https://www.linkedin.com/in/demetkarakus
+
